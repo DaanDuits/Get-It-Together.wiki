@@ -14,4 +14,4 @@ __Planning:__  [Trello](https://trello.com/b/cKJM6oi1/get-it-together)/[Miro](ht
 ## Github
 ### Branches
 All branches in Git and Github should use __kebab-case__ casing in their names.  
-Example: a new branch is made for camera movement is made. The name of the branch will be: `camera-movement`
+__Example:__ a new branch is made for camera movement is made. The name of the branch will be: `camera-movement`
